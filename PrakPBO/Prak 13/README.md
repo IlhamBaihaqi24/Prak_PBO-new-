@@ -1,4 +1,4 @@
-# LAPORAN PRAKTIKUM PBO - A
+<img width="1908" height="1076" alt="Screenshot 2026-11-29 020930" src="https://github.com/user-attachments/assets/ef95d04e-402e-4939-9566-c6defc8b87cb" /># LAPORAN PRAKTIKUM PBO - A
  
 NAMA        : Ilham Baihaqi
  
@@ -26,13 +26,15 @@ a. Composer
 ```bash
 composer --version
 ```
-![Versi Composer](IMAGES/01-composer-version.png)
+<img width="736" height="195" alt="composer" src="https://github.com/user-attachments/assets/c4717b0a-2726-494c-9ba5-0dbab150277e" />
+
  
 b. PHP (8.3 – 8.5)
 ```bash
 php -v
 ```
-![Versi PHP](IMAGES/02-php-version.png)
+<img width="687" height="93" alt="php" src="https://github.com/user-attachments/assets/fea1edf4-2e9b-422c-bd55-e5c74bded5b8" />
+
  
 c. Laravel 13
 ```bash
@@ -40,7 +42,8 @@ composer create-project laravel/laravel:^13.0 perpustakaan
 cd perpustakaan
 php artisan --version
 ```
-![Versi Laravel](IMAGES/03-laravel-version.png)
+<img width="830" height="68" alt="laravel" src="https://github.com/user-attachments/assets/bb8766b5-a0e7-4bc0-86ba-cef4d7397f2b" />
+
  
 ## 3. Panduan Menjalankan Laravel
  
@@ -51,15 +54,18 @@ touch database/database.sqlite
 php artisan migrate --seed
 php artisan serve
 ```
-![Laravel berjalan](IMAGES/04-artisan-serve.png)
- 
+
+<img width="1908" height="1076" alt="Screenshot 2026-11-29 020930" src="https://github.com/user-attachments/assets/09efca73-800f-44c3-bb3e-44fc58b2926a" />
+
 Hasil `http://127.0.0.1:8000/api/buku` di browser:
  
-![Hasil GET di browser](IMAGES/05-browser-api-buku.png)
+<img width="960" height="540" alt="get" src="https://github.com/user-attachments/assets/ca155396-18d1-4687-b958-d42a18333985" />
+
  
 ## 4. Route API (`routes/api.php`)
  
-![Isi routes/api.php](IMAGES/06-routes-api-php.png)
+<img width="404" height="269" alt="routeapiphp" src="https://github.com/user-attachments/assets/35d33320-1afc-46b1-a378-00fd95f329a3" />
+
  
 ```bash
 php artisan route:list --path=api
@@ -72,25 +78,29 @@ php artisan route:list --path=api
 ```bash
 curl http://127.0.0.1:8000/api/buku
 ```
-![GET](IMAGES/08-get.png)
+<img width="960" height="540" alt="get" src="https://github.com/user-attachments/assets/d74cc193-2538-4805-ab5c-9827490c9ae8" />
+
  
 **2. POST** — menambah buku (termasuk kolom `bahasa`)
 ```bash
 curl -X POST http://127.0.0.1:8000/api/buku -H "Content-Type: application/json" -H "Accept: application/json" -d '{"isbn":"978-602-1234-56-7","judul":"Uji","penulis":"X","tahun":2026,"jumlah_eksemplar":2,"bahasa":"id"}'
 ```
-![POST](IMAGES/09-post.png)
+<img width="960" height="540" alt="post" src="https://github.com/user-attachments/assets/f4adf856-465f-4e17-900d-afd25ec4aee0" />
+
  
 **3. PATCH** — mengubah sebagian data
 ```bash
 curl -X PATCH http://127.0.0.1:8000/api/buku/978-602-1234-56-7 -H "Content-Type: application/json" -H "Accept: application/json" -d '{"judul":"Uji (revisi)"}'
 ```
-![PATCH](IMAGES/10-patch.png)
+<img width="960" height="540" alt="patch" src="https://github.com/user-attachments/assets/77741c6a-6b99-4230-9486-bdd0fceaae80" />
+
  
 **4. DELETE** — menghapus buku
 ```bash
 curl -X DELETE http://127.0.0.1:8000/api/buku/978-602-1234-56-7 -H "Accept: application/json"
 ```
-![DELETE](IMAGES/11-delete.png)
+<img width="960" height="540" alt="delete" src="https://github.com/user-attachments/assets/206da1d7-53cd-4770-8c69-e878738083b6" />
+
  
 **5. Validasi** — POST tanpa `bahasa` ditolak
 ![Validasi gagal](IMAGES/12-validasi-bahasa.png)
